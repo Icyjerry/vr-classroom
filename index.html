@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>沉浸式 VR 真课堂 · A Demo</title>
+  </head>
+  <body>
+    <div id="app">
+      <main id="stage"></main>
+      <section class="hud" aria-label="课堂控制台">
+        <div class="brand">
+          <span class="live-dot"></span>
+          <div>
+            <strong>沉浸式真课堂</strong>
+            <small>WebXR visual prototype</small>
+          </div>
+        </div>
+        <div class="controls">
+          <button data-theme="math" class="active" title="数学 / 几何空间">数学</button>
+          <button data-theme="history" title="历史 / 稷下学宫">历史</button>
+          <button data-theme="bio" title="生物 / 雨林">生物</button>
+          <button id="resetView" title="重置视角和公式">重置</button>
+        </div>
+        <div class="status">
+          <span id="statusText">拖动黑板上的公式，展开 3D 勾股教具</span>
+        </div>
+      </section>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
